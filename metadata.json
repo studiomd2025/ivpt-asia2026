@@ -1,0 +1,6 @@
+{
+  "name": "Iconic Five Asian Proxy Tour 2026 Digital Passport",
+  "description": "Official digital travel document and visa portal for DEANAs attending the Iconic Five Asian Proxy Tour 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

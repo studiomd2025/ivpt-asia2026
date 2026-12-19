@@ -1,0 +1,24 @@
+{
+  "entities": {
+    "User": {
+      "description": "User profile for DEANA digital passport holders",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "displayName": { "type": "string", "maxLength": 50, "description": "Fan display name" },
+        "email": { "type": "string", "description": "User email address" },
+        "passportId": { "type": "string", "description": "Unique digital passport identifier e.g. IF-2026-XXXX" },
+        "createdAt": { "type": "google.firestore.v1.Value", "description": "Creation timestamp" },
+        "accountStatus": { "type": "string", "description": "Account registration status" }
+      },
+      "required": ["uid", "displayName", "email", "passportId", "createdAt", "accountStatus"]
+    }
+  },
+  "firestore": {
+    "paths": {
+      "/users/{userId}": {
+        "entity": "User",
+        "description": "User profile document keyed by Auth UID"
+      }
+    }
+  }
+}
